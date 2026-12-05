@@ -2,8 +2,8 @@ export const SITE_URL = 'https://hkhodkar.github.io';
 
 export const PROFILE = {
   name: 'Hatef Khodkar',
-  title: 'Senior Angular Developer',
-  role: 'Senior Front End Developer · Angular / TypeScript',
+  title: 'AI-Native Full-Stack Engineer',
+  role: 'Full-Stack Engineer · AI-Native Development · Angular / Python',
   location: 'Dubai, UAE',
   email: 'hatef.khodkar@hotmail.com',
   linkedin: 'https://linkedin.com/in/hatef-khodkar',

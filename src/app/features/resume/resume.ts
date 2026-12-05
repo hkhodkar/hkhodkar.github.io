@@ -27,9 +27,9 @@ export class Resume {
 
   constructor() {
     inject(SeoService).update({
-      title: 'Resume – Hatef Khodkar, Senior Angular Developer',
+      title: 'Resume – Hatef Khodkar, AI-Native Full-Stack Engineer',
       description:
-        'Resume of Hatef Khodkar: 7+ years of Angular and TypeScript experience across healthcare, logistics and marketplace products. Skills, experience and education.',
+        'Resume of Hatef Khodkar: 7+ years building web products with Angular, TypeScript and Python/FastAPI, AI-first for the last two years, across healthcare, logistics and marketplace products.',
       path: '/resume/',
     });
   }

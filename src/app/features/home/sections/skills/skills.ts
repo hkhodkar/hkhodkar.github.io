@@ -12,7 +12,7 @@ import { RevealDirective } from '../../../../shared/reveal.directive';
         <header class="section-head" appReveal>
           <p class="eyebrow">Skills</p>
           <h2 id="skills-title">Tools I use to deliver</h2>
-          <p>A modern Angular toolkit, backed by solid architecture, testing and delivery practices.</p>
+          <p>A full-stack, AI-first toolkit, backed by solid architecture, testing and delivery practices.</p>
         </header>
 
         <ul class="groups">

@@ -1,6 +1,6 @@
 # Hatef Khodkar – Portfolio
 
-Personal portfolio and online resume of **Hatef Khodkar**, Senior Angular Developer based in Dubai, UAE.
+Personal portfolio and online resume of **Hatef Khodkar**, AI-native full-stack engineer based in Dubai, UAE.
 
 **Live site: [hkhodkar.github.io](https://hkhodkar.github.io/)**
 

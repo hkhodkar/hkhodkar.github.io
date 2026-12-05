@@ -26,9 +26,9 @@ import { Skills } from './sections/skills/skills';
 export class Home {
   constructor() {
     inject(SeoService).update({
-      title: 'Hatef Khodkar – Senior Angular Developer for Hire',
+      title: 'Hatef Khodkar – AI-Native Full-Stack Engineer for Hire',
       description:
-        'Senior Angular Developer in Dubai with 7+ years building fast, reliable web apps, dashboards and admin panels. Available for freelance Angular and full-stack projects.',
+        'AI-native full-stack engineer in Dubai with 7+ years building web products end to end with Angular, TypeScript and Python/FastAPI. Available for freelance full-stack and AI-native projects.',
       path: '/',
     });
 

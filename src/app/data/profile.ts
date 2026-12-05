@@ -28,65 +28,64 @@ export interface SkillGroup {
 }
 
 export const SUMMARY =
-  'Front End Developer with 7+ years of experience building enterprise-scale, responsive web applications with Angular ' +
-  '(v11–v21), React, TypeScript, HTML5 and CSS3/SCSS in regulated environments (healthcare, logistics). Currently leading ' +
-  'frontend development of a greenfield Electronic Data Capture (EDC) platform for clinical research, including a dynamic ' +
-  'form builder, an ePRO module for patient-reported outcomes, study workflow automation, role-based interfaces and ' +
-  'real-time dashboards. Solid track record of translating UX/UI designs into clean, reusable code, integrating with ' +
-  'RESTful APIs and microservice back ends, and applying state management (NgRx, Signals, Redux) at scale. Hands-on ' +
-  'with automated testing (Playwright, Cypress, Jasmine, Vitest) and with AI-assisted development using Claude Code, ' +
-  'including internal tooling (custom skills, rules and hooks) that standardises how the team builds and reviews code. ' +
-  'Also available for freelance Angular and full-stack (Angular + Python/FastAPI) projects.';
+  'Full-stack engineer with 7+ years of experience who takes products from an idea to production: scoping, architecture, ' +
+  'delivery and the tooling around it. For the last two years I have built software AI-first, using Claude Code, Cursor ' +
+  'and Copilot as a daily part of design, coding, testing and review, and writing the skills, rules, hooks and agent ' +
+  'workflows that make AI-assisted development reliable for a whole team. Currently the lead frontend engineer on a ' +
+  'greenfield Electronic Data Capture (EDC) platform for clinical research at Huma, a regulated healthcare environment, ' +
+  'owning features end to end from requirements to release. On the back end I build Python/FastAPI services with ' +
+  'SQLAlchemy, JWT auth, WebSockets and pytest, and on the front end Angular (v11–v21), React and TypeScript at ' +
+  'enterprise scale. Also available for freelance full-stack (Angular + Python/FastAPI) and AI-native projects.';
 
 export const STATS: Stat[] = [
   { value: '7+', label: 'Years building production web apps' },
-  { value: 'v11–v21', label: 'Angular versions shipped' },
-  { value: '40+', label: 'Microservices integrated' },
+  { value: '2 years', label: 'Building AI-first with Claude Code, every day' },
+  { value: '20', label: 'Open-source apps with live demos, 8 of them full-stack' },
   { value: 'Healthcare', label: '& logistics, regulated enterprise domains' },
 ];
 
 export const SERVICES: Service[] = [
   {
-    icon: 'dashboard',
-    title: 'Angular web apps & dashboards',
+    icon: 'layers',
+    title: 'Full-stack web apps & MVPs',
     description:
-      'Responsive, data-rich single-page apps and real-time dashboards built with Angular, Signals and RxJS.',
-    proof: 'Real-time study dashboards for a clinical research platform',
-  },
-  {
-    icon: 'users',
-    title: 'Admin panels & CRMs',
-    description:
-      'Role-based admin panels, CRMs and internal tools with complex forms, tables and approval workflows.',
-    proof: 'CRM supporting operations across 10 company branches',
-  },
-  {
-    icon: 'refresh',
-    title: 'AngularJS → Angular migrations',
-    description:
-      'Move legacy AngularJS or older Angular versions to modern Angular step by step, without freezing delivery.',
-    proof: 'Led an admin panel migration from AngularJS to Angular',
+      'Complete products from idea to production: Angular or React front ends, Python/FastAPI back ends, auth, tests and deployment.',
+    proof: '8 full-stack Angular + FastAPI apps with live demos',
   },
   {
     icon: 'zap',
-    title: 'Performance, SSR & SEO',
+    title: 'AI-native development',
     description:
-      'Faster first loads with SSR or prerendering, lazy loading and bundle tuning, so pages rank and feel instant.',
-    proof: 'SSR migration that improved SEO performance by 70%',
+      'I build with Claude Code, Cursor and Copilot every day, with skills, rules and review steps that keep AI-written code consistent and tested.',
+    proof: 'Rolled out Claude Code skills, rules and hooks to a product team',
+  },
+  {
+    icon: 'refresh',
+    title: 'Fix & finish AI-built apps',
+    description:
+      'Started with Cursor, Lovable, Bolt or v0 and got stuck? I read the code, fix what is broken or unsafe, add tests and ship it.',
+    proof: 'Code conventions and E2E testing set up from scratch',
+  },
+  {
+    icon: 'code',
+    title: 'AI agents & automations',
+    description:
+      'Scheduled agents and automations built on Claude Code and MCP tools: they read sites or data, apply your rules and report by Telegram or email.',
+    proof: 'Agents that scan sites daily, score results and send reports',
+  },
+  {
+    icon: 'dashboard',
+    title: 'Dashboards, admin panels & complex forms',
+    description:
+      'Data-rich Angular apps: real-time dashboards, role-based admin panels, CRMs, form builders and multi-step workflows.',
+    proof: 'Form builder and study dashboards for a clinical research platform',
   },
   {
     icon: 'shield',
-    title: 'Testing with Playwright & Cypress',
+    title: 'Upgrades, migrations & testing',
     description:
-      'End-to-end, integration and unit tests that catch regressions early and keep every release safe to ship.',
-    proof: 'Set up a Playwright E2E framework from scratch',
-  },
-  {
-    icon: 'layers',
-    title: 'Full-stack with FastAPI',
-    description:
-      'Angular front ends paired with Python/FastAPI back ends and clean REST APIs for complete, deployable products.',
-    proof: 'Integrated front ends with 40+ RESTful microservices',
+      'AngularJS to Angular migrations, version upgrades, SSR and performance work, with Playwright and Cypress tests so releases stay safe.',
+    proof: 'Led an AngularJS to Angular migration; SSR that improved SEO by 70%',
   },
 ];
 
@@ -100,6 +99,8 @@ export const EXPERIENCE: Role[] = [
     intro:
       'Lead frontend developer on a greenfield Electronic Data Capture (EDC) platform – a clinical study management system covering study design, data-collection forms, patient-reported outcomes (ePRO), participant data entry and verification, and trial monitoring.',
     highlights: [
+      'End-to-end ownership: took features from requirements to production – clarifying scope with product and UX, breaking work into tasks, estimating, building, testing and releasing – on a platform that started from zero.',
+      'AI-native engineering: drove team-wide adoption of Claude Code; authored reusable skills for repetitive engineering tasks, plus project rules and hooks that enforce coding conventions in AI-assisted development and code review, so AI output stays consistent and reviewable.',
       'Architected the Angular frontend of the EDC platform from the ground up, delivering study creation, surveys, randomization, participant management and real-time study dashboards.',
       'Built a dynamic form builder for clinical data collection with conditional visibility, field dependencies, validation rules, a formula/calculation field engine and clinical data types such as partial dates.',
       'ePRO module: delivered electronic patient-reported outcomes end to end – a survey package builder for study teams, public survey pages that participants open from an invitation link, step-by-step navigation with live progress, option groups, read-only and locked states, and a completion flow that notifies the study team.',
@@ -107,7 +108,6 @@ export const EXPERIENCE: Role[] = [
       'Built the participant data-entry card: sign and lock at form, visit and participant level, SDV plans, missing/blocked states and reason-for-change capture that feeds the audit trail.',
       'Developed study workflow automation (status transitions, scheduled activities, notifications) and implemented role-aware interfaces so sponsors, monitors and site staff each see the data and actions appropriate to their role.',
       'Set up an end-to-end testing framework with Playwright and raised unit test coverage across shared SDKs using Jasmine.',
-      'Drove team-wide adoption of Claude Code: authored reusable skills for repetitive tasks, plus project rules and hooks that enforce coding conventions in AI-assisted development and code review.',
       'Worked closely with backend, product and UX/UI teams to turn Figma designs into production features in an Agile environment.',
     ],
   },
@@ -197,9 +197,36 @@ export const SKILL_GROUPS: SkillGroup[] = [
     ],
   },
   {
+    name: 'AI Engineering',
+    skills: [
+      'Claude Code (custom skills, hooks, project rules)',
+      'MCP tools',
+      'Scheduled LLM agents',
+      'Prompt engineering',
+      'AI-assisted code review & testing',
+      'Cursor',
+      'GitHub Copilot',
+    ],
+  },
+  {
+    name: 'Back End',
+    skills: [
+      'Python',
+      'FastAPI',
+      'Pydantic v2',
+      'SQLAlchemy',
+      'SQLite / SQL',
+      'REST API design',
+      'JWT & refresh-token auth',
+      'WebSockets',
+      'SignalR (real-time)',
+      'Microservices (40+ services)',
+    ],
+  },
+  {
     name: 'Architecture',
     skills: [
-      'Enterprise-scale frontend architecture',
+      'Greenfield product architecture',
       'Modular design',
       'Reusable component libraries',
       'Dynamic forms / form builders',
@@ -221,31 +248,24 @@ export const SKILL_GROUPS: SkillGroup[] = [
     ],
   },
   {
-    name: 'Integration',
-    skills: ['RESTful APIs', 'Secure APIs', 'Microservices (40+ services)', 'SignalR (real-time)', 'Python / FastAPI basics'],
-  },
-  {
     name: 'Testing',
-    skills: ['Playwright (E2E)', 'Cypress', 'Jasmine', 'Karma', 'Vitest', 'Integration testing', 'TDD'],
+    skills: ['Playwright (E2E)', 'Cypress', 'pytest', 'Jasmine', 'Karma', 'Vitest', 'Integration testing', 'TDD'],
   },
   {
-    name: 'AI-Assisted Dev',
+    name: 'Delivery',
     skills: [
-      'Claude / Claude Code (custom skills, hooks, project rules)',
-      'Cursor',
-      'GitHub Copilot',
-      'Code generation & refactoring',
-      'AI-assisted code review',
-      'Prompt engineering',
+      'End-to-end project ownership',
+      'Requirement analysis',
+      'Task breakdown & estimation',
+      'Release planning',
+      'Agile / Scrum',
+      'Code review',
+      'Cross-functional collaboration',
     ],
   },
   {
     name: 'Tools / DevOps',
-    skills: ['Git', 'GitHub Actions', 'Docker', 'Jenkins', 'CI/CD pipelines'],
-  },
-  {
-    name: 'Methodologies',
-    skills: ['Agile', 'Scrum', 'Code review', 'Coding standards', 'Cross-functional collaboration'],
+    skills: ['Git', 'GitHub Actions', 'Docker', 'Docker Compose', 'Jenkins', 'CI/CD pipelines'],
   },
 ];
 

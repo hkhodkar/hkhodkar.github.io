@@ -14,8 +14,8 @@ import { RevealDirective } from '../../../../shared/reveal.directive';
           <p class="eyebrow">Services</p>
           <h2 id="services-title">What I can build for you</h2>
           <p>
-            From a single feature to a complete product, I take Angular work from idea to production &mdash; with the
-            architecture, tests and polish that make it last.
+            From a single feature to a complete product, I take web products from idea to production, AI-first
+            &mdash; with the architecture, tests and polish that make them last.
           </p>
         </header>
 
